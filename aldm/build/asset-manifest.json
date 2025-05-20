@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/aldm_webapp/static/css/main.f855e6bc.css",
+    "main.js": "/aldm_webapp/static/js/main.3a52e206.js",
+    "static/js/453.cc8a7e5f.chunk.js": "/aldm_webapp/static/js/453.cc8a7e5f.chunk.js",
+    "index.html": "/aldm_webapp/index.html",
+    "main.f855e6bc.css.map": "/aldm_webapp/static/css/main.f855e6bc.css.map",
+    "main.3a52e206.js.map": "/aldm_webapp/static/js/main.3a52e206.js.map",
+    "453.cc8a7e5f.chunk.js.map": "/aldm_webapp/static/js/453.cc8a7e5f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.3a52e206.js"
+  ]
+}
